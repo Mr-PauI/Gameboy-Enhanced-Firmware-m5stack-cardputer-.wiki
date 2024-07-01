@@ -1,6 +1,6 @@
 
 Usage:
-An SD card is required; you can organize your files into directories, and are encouraged to do so with large file counts. On startup the firmware will show a brief splash screen and then display the contents of the root folder of your sd card. Directories will appear yellow, roms will appear white(select) and gray. You can use whatever you've configured for the controller up/down a/b to navigate, or use the arrow keys with enter and the back button.
+An SD card is required; you can organize your files into directories, and are encouraged to do so with large file counts. On startup the firmware will show a brief splash screen and then display the contents of the root folder of your sd card(.gb/.gbc and subfolders, everything else omitted). Directories will appear yellow, roms will appear white(select) and gray. You can use whatever you've configured for the controller up/down a/b to navigate, or use the arrow keys with enter and the back button.
 controller 'b' button and the back/del key will both return to the parent directory(if not at root)
 controller 'a' button and the enter key will both select the current directory or rom file
 
