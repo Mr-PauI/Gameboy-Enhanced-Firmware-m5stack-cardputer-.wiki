@@ -11,5 +11,7 @@ Changes made to settings during gameplay are saved immediately. Changes made to 
 
 ![image](https://github.com/Mr-PauI/Gameboy-Enhanced-Firmware-m5stack-cardputer-/assets/169319235/22402267-2687-45a6-b950-d92698dcfee4)
 
+
+
 ## Instructional videos 
-[How to use a joystick](https://youtu.be/SBD8JtFtE9g?si=V15o_fgvVhYyPAbM)
+[<img width="591" height="330" alt="jv2" src="https://github.com/user-attachments/assets/c3404bae-be57-43c7-8a28-4b50d4d7d34c" />](https://youtu.be/SBD8JtFtE9g?si=V15o_fgvVhYyPAbM)
